@@ -40,7 +40,8 @@ public class LLMClient
                 request.uploadHandler = new UploadHandlerRaw(bodyRaw);
                 request.downloadHandler = new DownloadHandlerBuffer();
                 request.SetRequestHeader("Content-Type", "application/json");
-                request.SetRequestHeader("Authorization", "Bearer " + _apiKey);
+                string key = string.IsNullOrWhiteSpace(ApiKeyProvider.Current) ? _apiKey : ApiKeyProvider.Current;
+                request.SetRequestHeader("Authorization", "Bearer " + key);
                 request.timeout = TIMEOUT_SECONDS;
 
                 var asyncOperation = request.SendWebRequest();

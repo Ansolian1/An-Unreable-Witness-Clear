@@ -61,7 +61,7 @@ public class GameBootstrapper : MonoBehaviour
 
     void OnGUI()
     {
-        if (!_keyMissing) return;
+        if (!_keyMissing || ApiKeyProvider.HasKey) return;
         var style = new GUIStyle(GUI.skin.label) { fontSize = 18 };
         style.normal.textColor = Color.red;
         GUI.Label(new Rect(10, 10, 1200, 80),

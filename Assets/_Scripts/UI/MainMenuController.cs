@@ -19,6 +19,7 @@ public class MainMenuController : MonoBehaviour
     const string ConfirmText = "Удалить прогресс? Нажмите ещё раз";
 
     MainUIPresenter _presenter;
+    ApiKeyMenuUI _apiKeyMenu;
     bool _hasProgress;
     bool _confirming;
     PlayerMode _prevMode;
@@ -29,6 +30,11 @@ public class MainMenuController : MonoBehaviour
         continueButton.onClick.AddListener(Close);
         newGameButton.onClick.AddListener(OnNewGame);
         quitButton.onClick.AddListener(Quit);
+        if (_apiKeyMenu == null)
+        {
+            _apiKeyMenu = gameObject.AddComponent<ApiKeyMenuUI>();
+            _apiKeyMenu.Initialize(root.transform, OnApiKeyAvailabilityChanged);
+        }
         Open(hasSave);
         _prevMode = mode.Mode;
     }
@@ -38,9 +44,17 @@ public class MainMenuController : MonoBehaviour
         _hasProgress = hasProgress;
         _confirming = false;
         newGameLabel.text = NewGameText;
-        continueButton.interactable = hasProgress;
+        bool hasKey = _apiKeyMenu == null || _apiKeyMenu.HasKey;
+        continueButton.interactable = hasProgress && hasKey;
+        newGameButton.interactable = hasKey;
         root.SetActive(true);
         mode.Set(PlayerMode.Menu);
+    }
+
+    void OnApiKeyAvailabilityChanged(bool hasKey)
+    {
+        if (continueButton != null) continueButton.interactable = _hasProgress && hasKey;
+        if (newGameButton != null) newGameButton.interactable = hasKey;
     }
 
     void Close()
@@ -51,6 +65,7 @@ public class MainMenuController : MonoBehaviour
 
     void OnNewGame()
     {
+        if (_apiKeyMenu != null && !_apiKeyMenu.HasKey) return;
         if (_hasProgress && !_confirming)
         {
             _confirming = true;
