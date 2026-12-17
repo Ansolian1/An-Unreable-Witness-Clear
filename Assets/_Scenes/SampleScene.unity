@@ -11409,6 +11409,10 @@ MonoBehaviour:
   moveSpeed: 5
   jumpForce: 5
   lookSensitivity: 0.1
+  footstepClips: []
+  stepDistance: 1.9
+  footstepVolume: 0.01
+  minFootstepSpeed: 1
 --- !u!1 &1733307568
 GameObject:
   m_ObjectHideFlags: 0
@@ -13413,6 +13417,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: robot_unity
       objectReference: {fileID: 0}
+    - target: {fileID: 2947422916651283803, guid: e03374fc700416d4dae15da0659374aa, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0b30bfbe9a88eba499e41d9f78085f25, type: 2}
     - target: {fileID: 3807433958406922930, guid: e03374fc700416d4dae15da0659374aa, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
