@@ -1,0 +1,16 @@
+{
+    "name": "DialogueModule.Transport",
+    "rootNamespace": "",
+    "references": [
+        "GUID:b553215d9f211954181295b64c81f4b0"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

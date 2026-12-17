@@ -1,0 +1,51 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Сборки
+*.apk
+*.aab
+
+# Секреты
+Assets/StreamingAssets/api_key.txt
+Assets/StreamingAssets/api_key.txt.meta
+.env
+.env.*
+*.env
+Assets/**/.env
+Assets/**/.env.meta
+
+# Автосохранения сцен после сбоев Unity
+Assets/_Recovery/
+Assets/_Recovery.meta
+
+_Archive_Voice/
+_Archive_Voice.meta
+
+# Служебные выгрузки и отчёты прогонов
+/AllMyCode.txt
+/structure.txt
+Docs/ModelComparison/

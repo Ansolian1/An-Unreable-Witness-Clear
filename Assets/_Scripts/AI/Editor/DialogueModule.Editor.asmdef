@@ -1,0 +1,19 @@
+{
+    "name": "DialogueModule.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:b553215d9f211954181295b64c81f4b0",
+        "GUID:875d6935ed4d32e4ba0f4a0653460156"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

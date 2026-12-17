@@ -1,0 +1,60 @@
+Ñòğóêòóğà ïàïîê òîìà Cool
+Ñåğèéíûé íîìåğ òîìà: 2165-913A
+D:.
+¦   AI.meta
+¦   Character.meta
+¦   Core.meta
+¦   Data.meta
+¦   DataBase.meta
+¦   Inventory.meta
+¦   UI.meta
+¦   ñòğóêòóğà.txt
+¦   
++---AI
+¦       LLMParser.cs
+¦       LLMParser.cs.meta
+¦       OpenRouterAPI.cs
+¦       OpenRouterAPI.cs.meta
+¦       PromptBuilder.cs
+¦       PromptBuilder.cs.meta
+¦       
++---Character
+¦       Interact.cs
+¦       Interact.cs.meta
+¦       SimpleFirstPerson.cs
+¦       SimpleFirstPerson.cs.meta
+¦       
++---Core
+¦       GameBootstrapper.cs
+¦       GameBootstrapper.cs.meta
+¦       GameRulesController.cs
+¦       GameRulesController.cs.meta
+¦       
++---Data
+¦       EvidenceSO.cs
+¦       EvidenceSO.cs.meta
+¦       LLMResponse.cs
+¦       LLMResponse.cs.meta
+¦       
++---DataBase
+¦       DatabaseManager.cs
+¦       DatabaseManager.cs.meta
+¦       GameDataModels.cs
+¦       GameDataModels.cs.meta
+¦       
++---Inventory
+¦       InventorySlotUI.cs
+¦       InventorySlotUI.cs.meta
+¦       
+L---UI
+        ChatMessageElement.cs
+        ChatMessageElement.cs.meta
+        MainUIPresenter.cs
+        MainUIPresenter.cs.meta
+        MainUIView.cs
+        MainUIView.cs.meta
+        NPCListElement.cs
+        NPCListElement.cs.meta
+        VerdictView.cs
+        VerdictView.cs.meta
+        
